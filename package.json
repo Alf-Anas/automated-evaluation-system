@@ -13,6 +13,8 @@
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^7.3.1",
     "@mui/material": "^7.3.1",
+    "@mui/x-data-grid": "^8.10.2",
+    "@uidotdev/usehooks": "^2.4.1",
     "axios": "^1.11.0",
     "cookies-next": "^6.1.0",
     "dayjs": "^1.11.13",
